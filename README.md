@@ -9,5 +9,5 @@ I will definitely learn to sign my letters
 
 <h1>meme of the day:</h1>
 <p align="center">
-<img width="736" height="736" alt="1bc1cce66b659b647c2dbefcb9750d51" src="https://github.com/user-attachments/assets/3a260614-9b72-484d-a9ef-2a0f52322f13" />
+<img width="700" height="433" alt="196b3eb5b94dec3e981d8b83033e8d24" src="https://github.com/user-attachments/assets/9bd908bb-56c2-463b-997f-f8af16e161a8" />
 </p>
